@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Corte Viral Studio - Edição de Vídeos Profissional</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">
+                <h1>Corte Viral Studio</h1>
+            </div>
+            <ul>
+                <li><a href="#hero">Início</a></li>
+                <li><a href="#services">Serviços</a></li>
+                <li><a href="#premium-portfolio">Portfólio</a></li>
+                <li><a href="#benefits">Benefícios</a></li>
+                <li><a href="#about">Sobre</a></li>
+                <li><a href="#contact">Contato</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="hero">
+        <div class="hero-content">
+            <h1>Transformamos vídeos comuns em conteúdo que gera resultados</h1>
+            <p>Edição profissional e thumbnails estratégicas para criadores que querem crescer</p>
+            <a href="#contact" class="cta-button">Fale conosco</a>
+        </div>
+        <div class="hero-bg">
+            <div class="timeline"></div>
+            <div class="frames"></div>
+        </div>
+    </section>
+
+    <section id="services">
+        <div class="container">
+            <h2>Nossos Serviços</h2>
+            <div class="services-grid">
+                <div class="service-card">
+                    <h3>Edição de Vídeos</h3>
+                    <p>Foco em retenção e ritmo para manter o público engajado do início ao fim.</p>
+                </div>
+                <div class="service-card">
+                    <h3>Criação de Thumbnails</h3>
+                    <p>Design estratégico para aumentar cliques e CTR, convertendo visualizações em engajamento.</p>
+                </div>
+                <div class="service-card">
+                    <h3>Pacotes Mensais</h3>
+                    <p>Soluções completas para criadores: edição ilimitada e suporte contínuo para crescimento consistente.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="premium-portfolio">
+        <div class="container">
+            <h2>Portfólio</h2>
+            <p class="subtitle">Edição focada em retenção, ritmo e resultado</p>
+            <p class="description">Cada projeto é desenvolvido para prender a atenção, melhorar o ritmo do conteúdo e elevar o desempenho do vídeo.</p>
+
+            <div class="portfolio-categories">
+                <div class="category">
+                    <h3>Gameplay</h3>
+                    <div class="video-grid">
+                        <div class="video-item" data-video="https://www.youtube.com/embed/dQw4w9WgXcQ">
+                            <img src="https://via.placeholder.com/400x250/FFA500/333?text=Gameplay+Edit" alt="Gameplay Edit">
+                            <div class="overlay">
+                                <div class="play-icon">▶</div>
+                            </div>
+                            <div class="video-info">
+                                <h4>Gameplay Edit</h4>
+                                <p>Edição dinâmica com foco em retenção e ritmo</p>
+                            </div>
+                        </div>
+                        <!-- Add more -->
+                    </div>
+                </div>
+
+                <div class="category">
+                    <h3>Cortes para TikTok/Reels</h3>
+                    <div class="video-grid">
+                        <div class="video-item" data-video="https://www.youtube.com/embed/dQw4w9WgXcQ">
+                            <img src="https://via.placeholder.com/400x250/FFA500/333?text=Corte+TikTok" alt="Corte TikTok">
+                            <div class="overlay">
+                                <div class="play-icon">▶</div>
+                            </div>
+                            <div class="video-info">
+                                <h4>Corte TikTok</h4>
+                                <p>Edição rápida e impactante para redes sociais</p>
+                            </div>
+                        </div>
+                        <!-- Add more -->
+                    </div>
+                </div>
+
+                <div class="category">
+                    <h3>Vídeos para YouTube</h3>
+                    <div class="video-grid">
+                        <div class="video-item" data-video="https://www.youtube.com/embed/dQw4w9WgXcQ">
+                            <img src="https://via.placeholder.com/400x250/FFA500/333?text=YouTube+Vlog" alt="YouTube Vlog">
+                            <div class="overlay">
+                                <div class="play-icon">▶</div>
+                            </div>
+                            <div class="video-info">
+                                <h4>YouTube Vlog</h4>
+                                <p>Edição profissional para conteúdo de longo formato</p>
+                            </div>
+                        </div>
+                        <!-- Add more -->
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Modal for video -->
+    <div id="video-modal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <div class="video-container">
+                <iframe id="video-player" src="" frameborder="0" allowfullscreen></iframe>
+            </div>
+        </div>
+    </div>
+
+    <section id="portfolio">
+        <div class="container">
+            <h2>Resultado que Falam por Si</h2>
+            <div class="portfolio-grid">
+                <div class="comparison">
+                    <div class="before">
+                        <img src="https://via.placeholder.com/300x200/333/666?text=Antes" alt="Antes">
+                        <span>Antes</span>
+                    </div>
+                    <div class="after">
+                        <img src="https://via.placeholder.com/300x200/FFA500/333?text=Depois" alt="Depois">
+                        <span>Depois</span>
+                    </div>
+                    <div class="results">
+                        <p>+150% Retenção</p>
+                        <p>+200% Cliques</p>
+                    </div>
+                </div>
+                <!-- Add more comparisons -->
+            </div>
+        </div>
+    </section>
+
+    <section id="benefits">
+        <div class="container">
+            <h2>Por Que Escolher Corte Viral Studio?</h2>
+            <div class="benefits-list">
+                <div class="benefit">
+                    <h4>Mais Retenção</h4>
+                    <p>Técnicas de edição que mantêm o público assistindo até o final.</p>
+                </div>
+                <div class="benefit">
+                    <h4>Mais Cliques</h4>
+                    <p>Thumbnails irresistíveis que convertem visualizações em engajamento.</p>
+                </div>
+                <div class="benefit">
+                    <h4>Mais Crescimento</h4>
+                    <p>Conteúdo profissional que impulsiona seu canal para o próximo nível.</p>
+                </div>
+                <div class="benefit">
+                    <h4>Comunicação Clara</h4>
+                    <p>Processo transparente e feedback construtivo para resultados perfeitos.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="about">
+        <div class="container">
+            <h2>Sobre Nós</h2>
+            <p>Somos uma agência especializada no crescimento de criadores de conteúdo. Nosso foco está na performance, consistência e qualidade, transformando vídeos em ferramentas poderosas de engajamento e monetização.</p>
+        </div>
+    </section>
+
+    <section id="contact">
+        <div class="container">
+            <h2>Pronto para elevar seu conteúdo?</h2>
+            <p>Entre em contato e descubra como podemos ajudar seu canal a crescer.</p>
+            <a href="mailto:contato@corteviralstudio.com" class="cta-button">Entrar em contato</a>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <h3>Corte Viral Studio</h3>
+                <div class="contact-links">
+                    <a href="https://instagram.com/corteviralstudio" target="_blank">Instagram</a>
+                    <a href="https://wa.me/5511999999999" target="_blank">WhatsApp</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

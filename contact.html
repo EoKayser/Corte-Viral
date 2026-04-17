@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contato - Agência Visual</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">
+                <h1>Agência Visual</h1>
+            </div>
+            <ul>
+                <li><a href="index.html">Início</a></li>
+                <li><a href="index.html#about">Sobre</a></li>
+                <li><a href="index.html#services">Serviços</a></li>
+                <li><a href="portfolio.html">Portfólio</a></li>
+                <li><a href="#contact">Contato</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="contact" class="contact-page">
+        <div class="container">
+            <h2>Entre em Contato</h2>
+            <p>Preencha o formulário abaixo para contratar nossos serviços ou envie uma mensagem no nosso servidor Discord.</p>
+
+            <div class="contact-options">
+                <div class="hire-form">
+                    <h3>Contratar pelo Site</h3>
+                    <form id="hireForm" action="mailto:contato@agenciavisual.com" method="post" enctype="text/plain">
+                        <label for="name">Nome:</label>
+                        <input type="text" id="name" name="name" required>
+
+                        <label for="email">E-mail:</label>
+                        <input type="email" id="email" name="email" required>
+
+                        <label for="service">Serviço Desejado:</label>
+                        <select id="service" name="service" required>
+                            <option value="">Selecione</option>
+                            <option value="video-editing">Edição de Vídeo</option>
+                            <option value="image-design">Design de Imagem</option>
+                            <option value="both">Ambos</option>
+                        </select>
+
+                        <label for="description">Descrição do Projeto:</label>
+                        <textarea id="description" name="description" rows="5" required></textarea>
+
+                        <button type="submit" class="submit-button">Enviar Solicitação</button>
+                    </form>
+                </div>
+
+                <div class="discord-option">
+                    <h3>Enviar para Discord</h3>
+                    <p>Junte-se ao nosso servidor Discord para discussões rápidas e suporte direto.</p>
+                    <a href="https://discord.gg/yourserverinvite" target="_blank" class="discord-button">Entrar no Discord</a>
+                    <p>Ou envie uma mensagem direta para nosso bot no servidor.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 Agência Visual. Todos os direitos reservados.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
